@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--
+  HOW TO EDIT
+  Text, price, times:                  this file
+  Photos, logo, tab icon:              replace a file in the Images folder, keeping the same name
+  Colours and sizes:                   style.css
+  Phone, WhatsApp, Instagram, address: top of script.js
+-->
+
+<!-- Website name (browser tab and search results) -->
+<title>Hrvački klub Lokomotiva</title>
+<meta property="og:title" content="Hrvački klub Lokomotiva">
+
+<!-- Website description (write it in both lines) -->
+<meta name="description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+<meta property="og:description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+
+<link rel="icon" href="Images/icon.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAV BAR ========== -->
+<nav>
+  <div class="bar">
+    <!-- Left: page links -->
+    <div class="nav-left">
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="#intro">Home</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#history">About us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Middle: logo -->
+    <a href="#intro" class="logo" aria-label="Home"><img class="img" src="Images/logo.jpg" alt="Club logo"></a>
+
+    <!-- Right: call, WhatsApp, Instagram (details are in script.js) -->
+    <div class="nav-right">
+      <a class="call-btn js-call" href="#">Call us</a>
+      <a class="nav-social js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="SVGS/whatsapp-white.svg" alt=""></a>
+      <a class="nav-social js-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><img src="SVGS/instagram-white.svg" alt=""></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== INTRO ========== -->
+<section id="intro">
+  <div class="hero-content">
+    <h1>Hrvački klub Lokomotiva</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+    <p class="hero-button"><a href="#contact" class="btn">Join the club</a></p>
+  </div>
+</section>
+
+<!-- ========== TEAM ========== -->
+<section id="team" class="alt">
+  <h2>The Lokomotiv Team</h2>
+  <div class="team">
+
+    <!-- Person 1 -->
+    <div>
+      <img class="img" src="Images/team-1.jpg" alt="Team member 1">
+      <h3>Lorem Ipsum</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+    </div>
+
+    <!-- Person 2 -->
+    <div>
+      <img class="img" src="Images/team-2.jpg" alt="Team member 2">
+      <h3>Dolor Sit</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== INFORMATION ========== -->
+<section id="information">
+  <h2>Training Info</h2>
+  <div class="info-grid">
+    <!-- EDIT the price here -->
+    <div>
+      <p class="info-label">Price</p>
+      <p class="info-value">€60 per month</p>
+    </div>
+    <!-- EDIT the days and times here -->
+    <div>
+      <p class="info-label">Monday to Friday</p>
+      <p class="info-value">19:00 - 20:00</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== HISTORY ========== -->
+<section id="history">
+  <div class="container">
+    <h2>About us</h2>
+
+    <!-- EDIT the About us paragraph here -->
+    <p class="about-text">
+        Danas Hrvački klub Lokomotiva nastavlja svoju sportsku priču oslanjajući se na tradiciju koja traje od 1945. godine. 
+        Klub predstavlja mjesto na kojem se susreću različite generacije sportaša, od djece koja tek ulaze u svijet hrvanja do iskusnih natjecatelja.
+        Njegova osnovna misija ostaje:
+        Razvoj hrvanja i promicanje sporta.
+        Rad s djecom i mladima.
+        Stvaranje kvalitetnih natjecatelja.
+        Sudjelovanje na domaćim i međunarodnim natjecanjima.
+        Razvijanje discipline, poštovanja, upornosti i sportskog duha.
+        Očuvanje zagrebačke hrvačke tradicije.
+        Lokomotiva nije samo mjesto sportskog treninga. Ona je sportska zajednica koja je kroz više od osam desetljeća stvarala generacije hrvača i ljudi povezanih zajedničkom ljubavlju prema sportu.
+    </p>
+
+    <!-- Copy one "article" block to add another row. Rows switch sides on their own. -->
+    <div class="timeline">
+      <article class="event">
+        <div class="photo"><img src="Images/about-1.jpg" alt="About us photo 1"></div>
+        <div>
+          <h3>1945 - 1951 Osnivanje i prvi koraci</h3>
+          <p>
+              Hrvački klub Lokomotiva osnovan je 1945. godine, neposredno nakon završetka Drugog svjetskog rata, u okviru Sportskog društva Lokomotiva u Zagrebu.<br>
+              Osnivači hrvačke sekcije bili su zaljubljenici u hrvački sport i bivši hrvači:
+              Stjepan Čimić
+              ,Antun Glumpak
+              ,Stanko Šneberger
+              ,Ivan Poslek<br>
+              U početku je djelovala kao teškoatletska sekcija, a okupljala je dvadesetak članova.<br>
+              Prve generacije trenirale su pod vodstvom Stanka Šnebergera i Ivana Posleka, koji su imali važnu ulogu u stvaranju temelja kluba.<br>
+              Već 1951. godine sekcija postaje samostalna jedinica, poznata kao Teškoatletski klub Lokomotiva (TAK Lokomotiva).<br>
+              Time započinje novo poglavlje organiziranog i kontinuiranog razvoja kluba.<br>
+          </p>
+        </div>
+      </article>
+
+      <article class="event">
+        <div class="photo"><img src="Images/about-2.jpg" alt="About us photo 2"></div>
+        <div>
+          <h3>1946 - 1956 Prvi veliki sportski uspjesi</h3>
+          <p>
+              Lokomotiva je već u prvim godinama postojanja pokazala da ima potencijal za stvaranje vrhunskih hrvača.<br>
+              Na državnom prvenstvu u Sarajevu, godinu dana nakon osnivanja, hrvači Lokomotive ostvarili su zapažene rezultate.<br>
+              Među prvim osvajačima medalja istaknuli su se:<br>
+              Alojz Moguljak – prvo mjesto, kategorija do 63 kg<br>
+              Ivan Mrkus – prvo mjesto, kategorija do 78 kg<br>
+              Stanko Šneberger – treće mjesto, kategorija do 57 kg<br>
+              Godine 1947. klub ostvaruje još jedan veliki uspjeh na prvenstvu Jugoslavije u Subotici, gdje osvaja četiri zlatne medalje, prema dostupnom povijesnom prikazu.<br>
+              Posebno se istaknuo Ivan Poslek, koji je u teškoj kategoriji pobijedio tadašnjeg državnog prvaka i reprezentativca Jovana Gobmara.<br>
+              Godine 1948. Lokomotiva dodatno jača dolaskom hrvača iz Dinama, a njezini članovi nastupaju i na međunarodnim natjecanjima.<br>
+              Tijekom 1950-ih klub nastavlja osvajati državne i republičke naslove. Na prvenstvu Hrvatske 1956. godine u grčko-rimskom stilu Lokomotivini hrvači osvajaju četiri prva mjesta.<br>
+          </p>
+        </div>
+      </article>
+
+      <article class="event">
+        <div class="photo"><img src="Images/about-3.jpg" alt="About us photo 3"></div>
+        <div>
+          <h3>1960 - 1980 Razdoblje razvoja i stvaranje velikih imena</h3>
+          <p>
+              Tijekom 1960-ih i 1970-ih Lokomotiva nastavlja razvijati natjecateljski pogon i rad s mlađim uzrastima.<br>
+              U tom razdoblju posebno se ističu dva imena koja su obilježila povijest kluba.<br>
+              Josip Čorak<br>
+              Josip Čorak bio je jedan od najznačajnijih hrvatskih hrvača svoje generacije. U povijesnim klupskim materijalima navodi se kao član Lokomotive i osoba zaslužna za razvoj hrvanja u klubu.<br>
+              Deset puta prvak Jugoslavije<br>
+              Prvak Europe<br>
+              Olimpijsko srebro u Münchenu 1972.<br>
+              Hrvački trener i sudac<br>
+              Njegovo sportsko ime predstavlja važan dio nasljeđa Lokomotive.<br>
+              <br>
+              Čedo Cvetković bio je natjecatelj, trener i sportski djelatnik Lokomotive.<br>
+              Zagrebački juniorski prvak 1970.<br>
+              Treće mjesto na prvenstvu Jugoslavije 1970.<br>
+              Bivši tajnik kluba<br>
+              Trener pionirske škole hrvanja<br>
+              Član tehničke komisije kluba<br>
+              Cvetković je svojim dugogodišnjim radom pridonio razvoju novih generacija hrvača.<br>
+              Godine 1975. na seniorskom prvenstvu Zagreba Lokomotivini hrvači ponovno ostvaruju zapažene rezultate:<br>
+              Branko Zgorelec – drugo mjesto<br>
+              Mladen Pjaca – treće mjesto<br>
+              Čedo Cvetković – treće mjesto<br>
+          </p>
+        </div>
+      </article>
+
+      <article class="event">
+        <div class="photo"><img src="Images/about-4.jpg" alt="About us photo 4"></div>
+        <div>
+          <h3>1980 - 2000 Tradicija koja se prenosi generacijama</h3>
+          <p>
+              O ovom razdoblju u javno dostupnim izvorima ima manje detaljnih rezultatskih podataka, pa ne bih izmišljao prvenstva, medalje ili imena sportaša.
+              Ono što je važno jest kontinuitet rada kluba i očuvanje hrvačke tradicije u Zagrebu.
+              Lokomotiva je kroz desetljeća bila mjesto okupljanja djece, mladih i odraslih koji su kroz hrvanje razvijali sportske sposobnosti, disciplinu, odgovornost i međusobno poštovanje.
+              Upravo je rad s mlađim kategorijama ostao jedan od važnih temelja klupskog identiteta.
+          </p>
+        </div>
+      </article>
+
+      <article class="event">
+        <div class="photo"><img src="Images/about-5.jpg" alt="About us photo 5"></div>
+        <div>
+          <h3>2015 - danas Lokomotiva i njezini istaknuti sportaši</h3>
+          <p>
+              U novijoj povijesti posebno se ističe rad trenera Marka Idžojtića, koji je u klubu od 1992. godine.
+              Njegov rad bio je usmjeren na razvoj mladih hrvača, stvaranje kvalitetne sportske osnove i uključivanje što većeg broja djece u hrvanje.
+              Važan dio tog razdoblja bio je razvoj škole hrvanja i uključivanje djece iz zagrebačkih osnovnih škola.
+              U veljači 2015. časopis HŽ Infrastrukture Željezničar objavljuje opširan članak o Lokomotivi povodom 70. obljetnice kluba.
+              U članku se navodi da klub djeluje bez prekida od 1945. godine te da je u tom trenutku okupljao oko 60 članova u natjecateljskoj ekipi i školi hrvanja.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT AND PRICING ========== -->
+<section id="contact" class="alt">
+  <div class="container">
+    <div class="contact-box">
+      <div class="contact-details">
+        <h3>Get in touch</h3>
+        <div class="socials">
+          <a class="js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="SVGS/whatsapp-blue.svg" alt=""></a>
+          <a class="js-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><img src="SVGS/instagram-blue.svg" alt=""></a>
+        </div>
+
+        <h3>Call us</h3>
+        <p><a id="phone" class="js-call"></a></p>
+
+        <h3>Find us</h3>
+        <p id="address"></p>
+      </div>
+
+      <iframe id="map" class="map" title="Club location on Google Maps" loading="lazy" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT the club name in the footer -->
+<footer>&copy; <span id="year"></span> Hrvački klub Lokomotiva</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
