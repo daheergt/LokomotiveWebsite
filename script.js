@@ -1,8 +1,9 @@
-﻿const CONFIG = {
-  phone:     "+385 99 530 0035",                          
-  whatsapp:  "385995300035",                              
+﻿
+const CONFIG = {
+  phone:     "+385 99 530 0035",                         
+  whatsapp:  "385995300035",                             
   instagram: "https://www.instagram.com/yourclubname",    
-  address:   "Ul. Đure Crnatka 18, 10000, Zagreb"            
+  address:   "Ul. Đure Crnatka 18, 10000, Zagreb"             
 };
 
 const place = encodeURIComponent(CONFIG.address);
@@ -15,15 +16,14 @@ document.getElementById("address").textContent = CONFIG.address;
 document.getElementById("year").textContent = new Date().getFullYear();
 document.getElementById("phone").textContent = CONFIG.phone;
 
-
-const TOP_ZONE = 100;   
+const TOP_ZONE = 100; 
 const nav = document.querySelector("nav");
 let lastY = window.scrollY;
 window.addEventListener("scroll", () => {
   const y = window.scrollY;
   const menuOpen = document.querySelector(".nav-links").classList.contains("open");
   if (y <= TOP_ZONE || menuOpen) nav.classList.remove("hidden");
-  else if (Math.abs(y - lastY) < 6) return;         
+  else if (Math.abs(y - lastY) < 6) return;          
   else nav.classList.toggle("hidden", y > lastY);
   lastY = y;
 }, { passive: true });
@@ -37,7 +37,7 @@ function goToPosition(link, getTop) {
 goToPosition('a[href="#intro"]', () => 0);
 goToPosition('a[href="#team"]', () => {
   const team = document.getElementById("team");
-  const spare = Math.max(window.innerHeight - team.offsetHeight, 0); 
+  const spare = Math.max(window.innerHeight - team.offsetHeight, 0);   
   return team.offsetTop - spare / 2;
 });
 

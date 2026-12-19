@@ -5,6 +5,7 @@
   --blue:  #1450c8;
   --black: #0b0d12;
   --dark-black: #000000;
+  --gold: #d4af37;
   --nav-height: 64px;
 
   --hero-image: url("Images/hero.jpg");
@@ -36,12 +37,13 @@ nav a { color: var(--white); text-decoration: none; }
 .nav-links a:hover { color: #7fa8ff; }
 .nav-social:hover { opacity: .7; }
 .logo { align-self: start; }   
-.logo .img { width: 90px; height: 90px; margin-top: 4px; aspect-ratio: 1; box-shadow: 0 4px 12px rgba(0, 0, 0, .4); }
+.logo .img { width: 90px; height: 90px; margin-top: 4px; aspect-ratio: 1; background: none; border: 0; border-radius: 0; object-fit: contain; filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .5)); }
 .nav-right { justify-self: end; display: flex; align-items: center; gap: 18px; }
 .call-btn { border: 2px solid var(--blue); border-radius: 4px; padding: 4px 14px; font-weight: bold; white-space: nowrap; }
 .call-btn:hover { background: var(--blue); }
 .nav-social img { display: block; width: 22px; height: 22px; }
 .menu-btn { display: none; background: none; border: 0; color: var(--white); font-size: 1.6rem; cursor: pointer; }
+
 
 #intro {
   display: flex; align-items: center; justify-content: center; text-align: center;
@@ -53,8 +55,8 @@ nav a { color: var(--white); text-decoration: none; }
     var(--dark-black);
 }
 .hero-content { max-width: 700px; }
-.hero-button { margin-top: 24px; }
-.btn { display: inline-block; padding: 12px 24px; border-radius: 6px; background: var(--blue); color: var(--white); text-decoration: none; font-weight: bold; }
+.hero-button { margin-top: 24px;  }
+.btn { display: inline-block; padding: 12px 24px; border-radius: 6px; background: linear-gradient(135deg, #f3d27a, #c9972b); color: var(--black); text-decoration: none; font-weight: bold; }
 
 
 .team { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 800px; margin: 0 auto; text-align: center; }
@@ -73,12 +75,13 @@ nav a { color: var(--white); text-decoration: none; }
 
 
 .about-text { max-width: 700px; margin: -16px auto 48px; text-align: center; }
-.timeline { --photo-ratio: 4 / 3; max-width: 1300px; margin: 0 auto; display: flex; flex-direction: column; gap: 90px; }  
+.timeline { --photo-ratio: 4 / 3; max-width: 1300px; margin: 0 auto; display: flex; flex-direction: column; gap: 90px; }   
 .event { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
-.event:nth-child(even) .photo { order: 2; }  
+.event:nth-child(even) .photo { order: 2; }   
 .event .photo { position: relative; aspect-ratio: var(--photo-ratio); overflow: hidden; background: var(--dark-black); border-radius: 8px; }
-.event .photo img { position: absolute; top: 0; left: 50%; height: 100%; width: auto; max-width: none; transform: translateX(-50%); }   
+.event .photo img { position: absolute; top: 0; left: 50%; height: 100%; width: auto; max-width: none; transform: translateX(-50%); }  
 .event h3 { margin-bottom: 12px; font-size: 1.8rem; color: var(--blue); }
+
 
 #contact { padding-top: 40px; padding-bottom: 40px; }  
 .contact-box { display: grid; grid-template-columns: 1fr 1.4fr; gap: 24px; }
@@ -103,7 +106,7 @@ footer { background: var(--black); color: var(--white); text-align: center; padd
 
   .timeline { gap: 40px; }
   .event { gap: 16px; }
-  .event:nth-child(even) .photo { order: 0; } 
+  .event:nth-child(even) .photo { order: 0; }  
   .logo .img { width: 60px; height: 60px; }
   .team .img { max-width: 220px; margin-left: auto; margin-right: auto; }
   .week { gap: 4px; }
