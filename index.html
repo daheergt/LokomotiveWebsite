@@ -1,92 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!--
-  HOW TO EDIT
-  Text, price, times:                  this file
-  Photos, logo, tab icon:              replace a file in the Images folder, keeping the same name
-  Colours and sizes:                   style.css
-  Phone, WhatsApp, Instagram, address: top of script.js
--->
-
-<!-- Website name (browser tab and search results) -->
 <title>Hrvački klub Lokomotiva</title>
 <meta property="og:title" content="Hrvački klub Lokomotiva">
 
-<!-- Website description (write it in both lines) -->
-<meta name="description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
-<meta property="og:description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+<meta name="description" content="Hrvački klub Lokomotiva – slobodni i grčko-rimski stil. Gdje ima jedinstva, tu je i pobjeda.">
+<meta property="og:description" content="Hrvački klub Lokomotiva – slobodni i grčko-rimski stil. Gdje ima jedinstva, tu je i pobjeda.">
 
 <link rel="icon" href="Images/icon.ico">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ========== NAV BAR ========== -->
 <nav>
   <div class="bar">
-    <!-- Left: page links -->
     <div class="nav-left">
       <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
       <ul class="nav-links">
-        <li><a href="#intro">Home</a></li>
-        <li><a href="#team">Team</a></li>
-        <li><a href="#history">About us</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#intro">Početna</a></li>
+        <li><a href="#team">Treneri</a></li>
+        <li><a href="#history">O nama</a></li>
+        <li><a href="#contact">Kontakt</a></li>
       </ul>
     </div>
 
-    <!-- Middle: logo -->
     <a href="#intro" class="logo" aria-label="Home"><img class="img" src="SVGS/logo.svg" alt="Club logo"></a>
 
-    <!-- Right: call, WhatsApp, Instagram (details are in script.js) -->
     <div class="nav-right">
-      <a class="call-btn js-call" href="#">Call us</a>
+      <a class="call-btn js-call" href="#">Nazovite nas</a>
       <a class="nav-social js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="SVGS/whatsapp-white.svg" alt=""></a>
       <a class="nav-social js-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><img src="SVGS/instagram-white.svg" alt=""></a>
     </div>
   </div>
 </nav>
 
-<!-- ========== INTRO ========== -->
 <section id="intro">
   <div class="hero-content">
       <h1>HRVAČKI KLUB LOKOMOTIVA - ZAGREB</h1>
-    <p>UBI CONCORDIA IBI VICTORIA</p>
-    <p class="hero-button"><a href="#contact" class="btn">Join the club</a></p>
+      <p>Hrvački klub Lokomotiva – slobodni i grčko-rimski stil. UBI CONCORDIA IBI VICTORIA.</p>
+    <p class="hero-button"><a href="#contact" class="btn">Pridruži se klubu</a></p>
   </div>
 </section>
 
-<!-- ========== TEAM ========== -->
 <section id="team" class="alt">
-  <h2>The Lokomotiv Team</h2>
+  <h2>Treneri Lokomotive</h2>
   <div class="team">
 
-    <!-- Person 1 -->
     <div>
       <img class="img" src="Images/team-1.jpg" alt="Team member 1">
       <h3>IVAN LIZATOVIĆ</h3>
       <p>GLAVNI TRENER</p>
     </div>
 
-    <!-- Person 2 -->
     <div>
       <img class="img" src="Images/team-2.jpg" alt="Team member 2">
       <h3>DOMINIK ETLINGER</h3>
       <p>TRENER ZA PARTER</p>
     </div>
 
-          <!-- Person 1 -->
     <div>
       <img class="img" src="Images/team-3.jpg" alt="Team member 1">
       <h3>FRANCISCO BARRIO CROATA</h3>
       <p>SLOBODNI STIL TRENER</p>
     </div>
 
-    <!-- Person 2 -->
     <div>
       <img class="img" src="Images/team-4.jpg" alt="Team member 2">
       <h3>IVAN MATEKOVIĆ</h3>
@@ -96,41 +76,39 @@
   </div>
 </section>
 
-<!-- ========== INFORMATION ========== -->
 <section id="information">
-  <h2>Training Info</h2>
+  <h2>Informacije o treningu</h2>
 
-  <!-- Calendar: "on" marks a training day. Add or remove it to change the days. -->
   <div class="week">
-    <div class="day on">Mon</div>
-    <div class="day on">Tue</div>
-    <div class="day on">Wed</div>
-    <div class="day on">Thu</div>
-    <div class="day on">Fri</div>
-    <div class="day">Sat</div>
-    <div class="day">Sun</div>
+    <div class="day on">Pon</div>
+    <div class="day on">Uto</div>
+    <div class="day on">Sri</div>
+    <div class="day on">Čet</div>
+    <div class="day on">Pet</div>
+    <div class="day">Sub</div>
+    <div class="day">Ned</div>
   </div>
 
   <div class="info-grid">
-    <!-- EDIT the price here -->
     <div>
-      <p class="info-label">Price</p>
-      <p class="info-value">€60 per month</p>
+      <p class="info-label">Cijena</p>
+      <p class="info-value">60 € mjesečno</p>
     </div>
-    <!-- EDIT the time here -->
     <div>
-      <p class="info-label">Time</p>
+      <p class="info-label">Vrijeme</p>
       <p class="info-value">19:00 - 21:00</p>
+    </div>
+    <div>
+      <p class="info-label">Dobni uvjet</p>
+      <p class="info-value">10+</p>
     </div>
   </div>
 </section>
 
-<!-- ========== HISTORY ========== -->
 <section id="history">
   <div class="container">
-    <h2>About us</h2>
+    <h2>O nama</h2>
 
-    <!-- EDIT the About us paragraph here -->
     <p class="about-text">
         Danas Hrvački klub Lokomotiva nastavlja svoju sportsku priču oslanjajući se na tradiciju koja traje od 1945. godine. 
         Klub predstavlja mjesto na kojem se susreću različite generacije sportaša, od djece koja tek ulaze u svijet hrvanja do iskusnih natjecatelja.
@@ -144,7 +122,6 @@
         Lokomotiva nije samo mjesto sportskog treninga. Ona je sportska zajednica koja je kroz više od osam desetljeća stvarala generacije hrvača i ljudi povezanih zajedničkom ljubavlju prema sportu.
     </p>
 
-    <!-- Copy one "article" block to add another row. Rows switch sides on their own. -->
     <div class="timeline">
       <article class="event">
         <div class="photo"><img src="Images/about-1.jpg" alt="About us photo 1"></div>
@@ -244,21 +221,23 @@
   </div>
 </section>
 
-<!-- ========== CONTACT AND PRICING ========== -->
 <section id="contact" class="alt">
   <div class="container">
     <div class="contact-box">
       <div class="contact-details">
-        <h3>Get in touch</h3>
+        <h3>Javite nam se</h3>
         <div class="socials">
           <a class="js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="SVGS/whatsapp-blue.svg" alt=""></a>
           <a class="js-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><img src="SVGS/instagram-blue.svg" alt=""></a>
         </div>
 
-        <h3>Call us</h3>
+        <h3>Nazovite nas</h3>
         <p><a id="phone" class="js-call"></a></p>
 
-        <h3>Find us</h3>
+        <h3>Pošaljite nam e-mail</h3>
+        <p><a id="email"></a></p>
+
+        <h3>Pronađite nas</h3>
         <p id="address"></p>
       </div>
 
@@ -267,7 +246,6 @@
   </div>
 </section>
 
-<!-- EDIT the club name in the footer -->
 <footer>&copy; <span id="year"></span> Hrvački klub Lokomotiva</footer>
 
 <script src="script.js"></script>
